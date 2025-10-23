@@ -5,45 +5,45 @@ function generate(userMove){
     
     let result = '';
     
-    if( value < 1/3){
-        computerMove = 'rock';
-    }else if(value < 2/3 ){
-        computerMove = 'paper';
+    if( value <= 1/3){
+        computerMove = 'Rock';
+    }else if(value <= 2/3 ){
+        computerMove = 'Paper';
     }else if(value <= 1){
-        computerMove = 'scissor';
+        computerMove = 'Scissors';
     }
-    if(userMove === 'rock'){
-        if(computerMove === 'rock'){
-            result = 'tie';
-        }else if(computerMove === 'paper'){
-            result = 'you lost!';
-        }else if(computerMove === 'scissor'){
-            result = 'you won!'
+    if(userMove === 'Rock'){
+        if(computerMove === 'Rock'){
+            result = 'Its a Tie!';
+        }else if(computerMove === 'Paper'){
+            result = 'You Lost!';
+        }else if(computerMove === 'Scissors'){
+            result = 'You Won!'
         }
     }
     
-    if(userMove === 'scissor'){
-        if(computerMove === 'rock'){
-            result = 'you lost!';
-        }else if(computerMove === 'paper'){
-            result = 'you won!';
-        }else if(computerMove === 'scissor'){
-            result = 'its a tie!'
+    if(userMove === 'Scissors'){
+        if(computerMove === 'Rock'){
+            result = 'You Lost!';
+        }else if(computerMove === 'Paper'){
+            result = 'You won!';
+        }else if(computerMove === 'Scissors'){
+            result = 'Its a Tie!'
         }
     }
     
-    if(userMove === 'paper'){
-        if(computerMove === 'rock'){
-            result = 'you won!';
-        }else if(computerMove === 'paper'){
-            result = 'its a tie!';
-        }else if(computerMove === 'scissor'){
-            result = 'you lost!'
+    if(userMove === 'Paper'){
+        if(computerMove === 'Rock'){
+            result = 'You Won!';
+        }else if(computerMove === 'Paper'){
+            result = 'Its a Tie!';
+        }else if(computerMove === 'Scissors'){
+            result = 'You Lost!'
         }
     }
     
     
     
-    alert(`you chose ${userMove} the computer chose ${computerMove} so ${result}`);
+    alert(`You chose ${userMove} The computer chose ${computerMove} so, ${result}`);
 }
 
