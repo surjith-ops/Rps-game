@@ -6,44 +6,47 @@ function generate(userMove){
     let result = '';
     
     if( value <= 1/3){
-        computerMove = 'Rock';
+        computerMove = '✊';
     }else if(value <= 2/3 ){
-        computerMove = 'Paper';
+        computerMove = '✋';
     }else if(value <= 1){
-        computerMove = 'Scissors';
+        computerMove = '✌️';
     }
-    if(userMove === 'Rock'){
-        if(computerMove === 'Rock'){
+    if(userMove === '✊'){
+        if(computerMove === '✊'){
             result = 'Its a Tie!';
-        }else if(computerMove === 'Paper'){
+        }else if(computerMove === '✋'){
             result = 'You Lost!';
-        }else if(computerMove === 'Scissors'){
+        }else if(computerMove === '✌️'){
             result = 'You Won!'
         }
     }
     
-    if(userMove === 'Scissors'){
-        if(computerMove === 'Rock'){
+    if(userMove === '✌️'){
+        if(computerMove === '✊'){
             result = 'You Lost!';
-        }else if(computerMove === 'Paper'){
+        }else if(computerMove === '✋'){
             result = 'You won!';
-        }else if(computerMove === 'Scissors'){
+        }else if(computerMove === '✌️'){
             result = 'Its a Tie!'
         }
     }
     
-    if(userMove === 'Paper'){
-        if(computerMove === 'Rock'){
+    if(userMove === '✋'){
+        if(computerMove === '✊'){
             result = 'You Won!';
-        }else if(computerMove === 'Paper'){
+        }else if(computerMove === '✋'){
             result = 'Its a Tie!';
-        }else if(computerMove === 'Scissors'){
+        }else if(computerMove === '✌️'){
             result = 'You Lost!'
         }
     }
     
+    document.querySelector('.js-result').innerText = `${result}`;
     
+    document.querySelector('.js-usermove').innerText = `${userMove}`;
     
-    alert(`You chose ${userMove} The computer chose ${computerMove} so, ${result}`);
+    document.querySelector('.js-computermove').innerText = `${computerMove}`;
 }
 
+    
