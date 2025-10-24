@@ -28,7 +28,7 @@ body {
   gap: 20px;
 }
 
-.interaction-button{
+.interaction-button,.js-usermove,.js-computermove{
   padding: 22px 22px 22px 22px;
   border-radius: 35px;
   background-color: whitesmoke;
